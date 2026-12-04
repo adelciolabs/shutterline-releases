@@ -1,5 +1,5 @@
 {
-  "latest": "0.9.1",
+  "latest": "0.9.2",
   "minVersion": "0.9.0",
   "expires": "2027-02-28",
   "blocked": false,
@@ -9,11 +9,11 @@
     "ro": ""
   },
   "notes": {
-    "en": "Optional anonymous statistics and optional help training the editing AI. Only numbers are sent, never photos.",
-    "ro": "Statistici anonime opționale și ajutor opțional la antrenarea AI-ului de editare. Se trimit doar cifre, niciodată poze."
+    "en": "Sync no longer stops on files with a wrong clock, projects survive a crash, Multicam shows the whole event, camera order without cuts, Lightroom-style sliders, Feedback button and diagnostic report.",
+    "ro": "Sincronizarea nu se mai oprește la fișiere cu ceasul greșit, proiectele rezistă la o închidere neașteptată, Multicam arată tot evenimentul, ordinea camerelor fără tăieturi, slidere ca în Lightroom, buton de Feedback și raport de diagnostic."
   },
   "download": {
-    "win32": "https://github.com/adelciolabs/shutterline-releases/releases/download/v0.9.1/Shutterline-Setup-0.9.1.exe"
+    "win32": "https://github.com/adelciolabs/shutterline-releases/releases/download/v0.9.2/Shutterline-Setup-0.9.2.exe"
   },
   "page": "https://github.com/adelciolabs/shutterline-releases/releases/latest"
 }
