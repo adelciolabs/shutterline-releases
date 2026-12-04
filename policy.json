@@ -1,0 +1,19 @@
+{
+  "latest": "0.9.0",
+  "minVersion": "0.9.0",
+  "expires": "2027-02-28",
+  "blocked": false,
+  "blockedVersions": [],
+  "message": {
+    "ro": "",
+    "en": ""
+  },
+  "notes": {
+    "ro": "Alpha publică: acces liber, actualizări din aplicație.",
+    "en": "Public alpha: open access, in-app updates."
+  },
+  "download": {
+    "win32": "https://github.com/adelciolabs/shutterline-releases/releases/download/v0.9.0/Shutterline-Setup-0.9.0.exe"
+  },
+  "page": "https://github.com/adelciolabs/shutterline-releases/releases/latest"
+}
