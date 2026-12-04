@@ -1,8 +1,31 @@
-# Shutterline · Politica de confidențialitate / Privacy policy
+# Shutterline · Privacy policy / Politica de confidențialitate
 
-Ultima actualizare / Last updated: 04.12.2026 · Adelcio Labs, Iași, România
+Last updated / Ultima actualizare: 04.12.2026 · Adelcio Labs, Iași, Romania
 
-## Pe scurt
+## English
+
+Shutterline works on your computer. Your footage, photos and projects never leave it.
+The app sends data in only three cases, and you choose two of them.
+
+| What | When | Where | Contains |
+|---|---|---|---|
+| Update check | every start | GitHub (reads policy.json) | nothing about you |
+| Anonymous statistics | only if you tick "Anonymous statistics" | PostHog, EU servers | app version, operating system, modules used, sync/export results (numbers), errors |
+| AI training data | only if you tick "Help train the editing AI" | Supabase, EU servers | for each exported photo: the edit values (exposure, white balance, etc.), camera model and numeric image features |
+
+We never send: video or photo files, previews, faces, file or folder names, project names, GPS data, or text you typed.
+
+Each installation has an anonymous identifier (a cryptographic fingerprint of the computer), so we can count installations without knowing who you are.
+
+### Your rights (GDPR)
+- Turn statistics and AI training off at any time in Settings.
+- To delete what was sent, open a request at https://github.com/adelciolabs/shutterline-releases/issues with the Computer ID shown in Settings.
+- The data is used only to improve Shutterline and is never sold.
+
+---
+
+## Română
+
 Shutterline lucrează pe calculatorul tău. Filmările, pozele și proiectele tale nu pleacă nicăieri.
 Aplicația trimite date doar în trei situații, iar două dintre ele le alegi tu.
 
@@ -16,14 +39,7 @@ Nu trimitem niciodată: fișiere video sau foto, previzualizări, fețe, nume de
 
 Fiecare instalare are un identificator anonim (o amprentă criptografică a calculatorului), ca să putem număra instalările fără să știm cine ești.
 
-## Drepturile tale (GDPR)
+### Drepturile tale (GDPR)
 - Poți opri oricând statisticile și datele pentru AI din Setări.
 - Poți cere ștergerea datelor trimise: deschide o cerere la https://github.com/adelciolabs/shutterline-releases/issues cu ID-ul computerului din Setări (sau din aplicație, când adăugăm butonul).
 - Datele sunt folosite doar pentru a îmbunătăți Shutterline și nu sunt vândute.
-
-## In short (English)
-Shutterline works on your computer; your footage, photos and projects never leave it. The app sends data only for
-update checks (reads a file from GitHub), and, only if you opt in, anonymous usage statistics (PostHog, EU) and the
-numbers behind exported photo edits for training the editing AI (Supabase, EU). Never footage, photos, faces, file or
-folder names, project names, GPS or text you typed. Turn either off in Settings at any time; to delete what was sent,
-open a request at https://github.com/adelciolabs/shutterline-releases/issues with the Computer ID shown in Settings.
