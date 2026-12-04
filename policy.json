@@ -1,19 +1,19 @@
 {
-  "latest": "0.9.0",
+  "latest": "0.9.1",
   "minVersion": "0.9.0",
   "expires": "2027-02-28",
   "blocked": false,
   "blockedVersions": [],
   "message": {
-    "ro": "",
-    "en": ""
+    "en": "",
+    "ro": ""
   },
   "notes": {
-    "ro": "Alpha publică: acces liber, actualizări din aplicație.",
-    "en": "Public alpha: open access, in-app updates."
+    "en": "Optional anonymous statistics and optional help training the editing AI. Only numbers are sent, never photos.",
+    "ro": "Statistici anonime opționale și ajutor opțional la antrenarea AI-ului de editare. Se trimit doar cifre, niciodată poze."
   },
   "download": {
-    "win32": "https://github.com/adelciolabs/shutterline-releases/releases/download/v0.9.0/Shutterline-Setup-0.9.0.exe"
+    "win32": "https://github.com/adelciolabs/shutterline-releases/releases/download/v0.9.1/Shutterline-Setup-0.9.1.exe"
   },
   "page": "https://github.com/adelciolabs/shutterline-releases/releases/latest"
 }
