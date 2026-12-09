@@ -1,5 +1,5 @@
 {
-  "latest": "0.11.0",
+  "latest": "0.12.0",
   "minVersion": "0.9.0",
   "expires": "2027-02-28",
   "blocked": false,
@@ -9,11 +9,11 @@
     "ro": ""
   },
   "notes": {
-    "en": "New: Video Assistant. The wedding sorted by scene (church, civil or christening), three trim variants per scene with the reason for every cut, one bin and timeline per scene in Resolve. Multicam is now a tab in the Assistant: moments start on the recommended camera, optional cut suggestions, a slider to move the timeline.",
-    "ro": "Nou: Asistentul video. Nunta organizată pe scene (religioasă, civilă sau botez), trei variante de tăiere pe scenă cu motivul fiecărei tăieturi, un bin și un timeline pe scenă în Resolve. Multicam e acum un tab în Asistent: momentele pornesc pe camera recomandată, sugestii de tăietură opționale, slider pentru mutat timeline-ul."
+    "en": "New: the Assistant is complete (storyboard scenes, a Resolve-style Multicam timeline, Rough cut, Search), the Film module (a highlight cut on the beat of your music) and Delivery (a client gallery). Plus fixes from your feedback: photos keep loading in the background, no hang at start, portrait photos not stretched in Edit, styles you can try on a photo, foldable side panels.",
+    "ro": "Nou: Asistentul e complet (scene în storyboard, timeline Multicam ca în Resolve, Rough cut, Caută), modulul Film (highlight tăiat pe beat-ul muzicii tale) și Livrare (galerie pentru client). Plus reparații din feedback-ul vostru: pozele se încarcă în fundal, fără blocare la pornire, pozele portret nu mai sunt întinse în Editare, stiluri pe care le încerci pe poză, panouri laterale pliabile."
   },
   "download": {
-    "win32": "https://github.com/adelciolabs/shutterline-releases/releases/download/v0.11.0/Shutterline-Setup-0.11.0.exe"
+    "win32": "https://github.com/adelciolabs/shutterline-releases/releases/download/v0.12.0/Shutterline-Setup-0.12.0.exe"
   },
   "page": "https://github.com/adelciolabs/shutterline-releases/releases/latest"
 }
