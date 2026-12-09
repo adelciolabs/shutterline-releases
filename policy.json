@@ -1,5 +1,5 @@
 {
-  "latest": "0.10.0",
+  "latest": "0.11.0",
   "minVersion": "0.9.0",
   "expires": "2027-02-28",
   "blocked": false,
@@ -9,11 +9,11 @@
     "ro": ""
   },
   "notes": {
-    "en": "New look: modules in a dock at the bottom, a big cover on Home, covers that no longer disappear. Sync in Syncaila style, Cull with an exact number per moment and a summary, Edit with relative apply-to-moment and an offline assistant.",
-    "ro": "Aspect nou: modulele într-un dock jos, copertă mare pe Acasă, coperți care nu mai dispar. Sync în stilul Syncaila, Selecție cu număr exact pe momente și rezumat, Editare cu aplicare relativă pe moment și asistent offline."
+    "en": "New: Video Assistant. The wedding sorted by scene (church, civil or christening), three trim variants per scene with the reason for every cut, one bin and timeline per scene in Resolve. Multicam is now a tab in the Assistant: moments start on the recommended camera, optional cut suggestions, a slider to move the timeline.",
+    "ro": "Nou: Asistentul video. Nunta organizată pe scene (religioasă, civilă sau botez), trei variante de tăiere pe scenă cu motivul fiecărei tăieturi, un bin și un timeline pe scenă în Resolve. Multicam e acum un tab în Asistent: momentele pornesc pe camera recomandată, sugestii de tăietură opționale, slider pentru mutat timeline-ul."
   },
   "download": {
-    "win32": "https://github.com/adelciolabs/shutterline-releases/releases/download/v0.10.0/Shutterline-Setup-0.10.0.exe"
+    "win32": "https://github.com/adelciolabs/shutterline-releases/releases/download/v0.11.0/Shutterline-Setup-0.11.0.exe"
   },
   "page": "https://github.com/adelciolabs/shutterline-releases/releases/latest"
 }
