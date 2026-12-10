@@ -1,5 +1,5 @@
 {
-  "latest": "0.12.0",
+  "latest": "0.12.1",
   "minVersion": "0.9.0",
   "expires": "2027-02-28",
   "blocked": false,
@@ -9,11 +9,28 @@
     "ro": ""
   },
   "notes": {
-    "en": "New: the Assistant is complete (storyboard scenes, a Resolve-style Multicam timeline, Rough cut, Search), the Film module (a highlight cut on the beat of your music) and Delivery (a client gallery). Plus fixes from your feedback: photos keep loading in the background, no hang at start, portrait photos not stretched in Edit, styles you can try on a photo, foldable side panels.",
-    "ro": "Nou: Asistentul e complet (scene în storyboard, timeline Multicam ca în Resolve, Rough cut, Caută), modulul Film (highlight tăiat pe beat-ul muzicii tale) și Livrare (galerie pentru client). Plus reparații din feedback-ul vostru: pozele se încarcă în fundal, fără blocare la pornire, pozele portret nu mai sunt întinse în Editare, stiluri pe care le încerci pe poză, panouri laterale pliabile."
+    "en": "Updates now install themselves: the update screen downloads, checks and installs the new version, then reopens Shutterline. Film gets slow motion (50p footage at 50 %) and natural sound under the music (a baby crying, applause, the priest's chant). The Assistant reads night-time entrances better, same-model cameras in one folder are told apart, and import is about 3x faster.",
+    "ro": "Update-urile se instalează acum singure: ecranul de update descarcă, verifică și instalează versiunea nouă, apoi redeschide Shutterline. Filmul are slow motion (filmările la 50p la 50 %) și sunet natural sub muzică (plânsul bebelușului, aplauzele, corul preotului). Asistentul recunoaște mai bine intrarea pe filmările de noapte, camerele de același model din același folder sunt separate, iar importul e cam de 3 ori mai rapid."
   },
   "download": {
-    "win32": "https://github.com/adelciolabs/shutterline-releases/releases/download/v0.12.0/Shutterline-Setup-0.12.0.exe"
+    "win32": "https://github.com/adelciolabs/shutterline-releases/releases/download/v0.12.1/Shutterline-Setup-0.12.1.exe"
   },
-  "page": "https://github.com/adelciolabs/shutterline-releases/releases/latest"
+  "page": "https://github.com/adelciolabs/shutterline-releases/releases/latest",
+  "sha256": {
+    "win32": "065254c72f0867fe279aa4b466533ee8f04063b12eb861fe2e51bd321b5dd076"
+  },
+  "highlights": {
+    "en": [
+      "Automatic updates",
+      "Film: slow motion",
+      "Film: natural sound",
+      "Better night entrances"
+    ],
+    "ro": [
+      "Actualizări automate",
+      "Film: slow motion",
+      "Film: sunet natural",
+      "Intrarea pe noapte, mai bine"
+    ]
+  }
 }
